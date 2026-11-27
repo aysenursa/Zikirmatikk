@@ -1,0 +1,75 @@
+import { ViewStyle } from 'react-native';
+
+export const pinkTheme = {
+  colors: {
+    background: '#FFF5F8',
+    surface: '#FFFFFF',
+    surfaceSoft: '#FFE8F0',
+    surfaceMuted: '#FCE0EA',
+    primary: '#E94E89',
+    primaryDark: '#B82563',
+    primaryLight: '#F89BBF',
+    accent: '#FF75A8',
+    roseGold: '#E8A5B8',
+    textPrimary: '#3A1829',
+    textSecondary: '#734B5E',
+    textMuted: '#A57C8F',
+    border: '#F7CEE0',
+    borderStrong: '#F1A9C6',
+    success: '#D94B82',
+    successBg: '#FFE3EE',
+    warning: '#C95B7A',
+    danger: '#C82855',
+    white: '#FFFFFF',
+    tabBarBg: '#FFFFFF',
+    tabActive: '#E94E89',
+    tabInactive: '#B48B9D',
+  },
+  gradients: {
+    primary: ['#FF75A8', '#E94E89', '#C82F6E'] as const,
+    header: ['#FFE0EC', '#FFF5F8'] as const,
+    heroCard: ['#E94E89', '#C22B6B'] as const,
+    softCard: ['#FFFFFF', '#FFF0F6'] as const,
+    buttonRing: ['#FF9BC0', '#E94E89'] as const,
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+    xxl: 28,
+  },
+  radius: {
+    sm: 10,
+    md: 16,
+    lg: 22,
+    xl: 28,
+    full: 9999,
+  },
+  shadows: {
+    card: {
+      shadowColor: '#D84B84',
+      shadowOffset: { width: 0, height: 4 },
+      shadowOpacity: 0.1,
+      shadowRadius: 12,
+      elevation: 3,
+    } as ViewStyle,
+    elevated: {
+      shadowColor: '#B82563',
+      shadowOffset: { width: 0, height: 8 },
+      shadowOpacity: 0.16,
+      shadowRadius: 18,
+      elevation: 6,
+    } as ViewStyle,
+    button: {
+      shadowColor: '#E94E89',
+      shadowOffset: { width: 0, height: 10 },
+      shadowOpacity: 0.3,
+      shadowRadius: 20,
+      elevation: 10,
+    } as ViewStyle,
+  },
+} as const;
+
+export type PinkTheme = typeof pinkTheme;

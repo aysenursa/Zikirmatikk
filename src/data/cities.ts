@@ -1,0 +1,51 @@
+import { CityInfo } from '../types';
+
+export const TURKISH_CITIES: CityInfo[] = [
+  { id: 'istanbul', name: 'İstanbul', plate: 34, lat: 41.0082, lng: 28.9784, diyanetCityId: '539', diyanetDistrictId: '9541' },
+  { id: 'ankara', name: 'Ankara', plate: 6, lat: 39.9334, lng: 32.8597, diyanetCityId: '506', diyanetDistrictId: '9206' },
+  { id: 'izmir', name: 'İzmir', plate: 35, lat: 38.4237, lng: 27.1428, diyanetCityId: '540', diyanetDistrictId: '9560' },
+  { id: 'bursa', name: 'Bursa', plate: 16, lat: 40.1885, lng: 29.061, diyanetCityId: '520', diyanetDistrictId: '9335' },
+  { id: 'antalya', name: 'Antalya', plate: 7, lat: 36.8969, lng: 30.7133, diyanetCityId: '507', diyanetDistrictId: '9225' },
+  { id: 'adana', name: 'Adana', plate: 1, lat: 37.0, lng: 35.3213, diyanetCityId: '500', diyanetDistrictId: '9146' },
+  { id: 'konya', name: 'Konya', plate: 42, lat: 37.8746, lng: 32.4932, diyanetCityId: '552', diyanetDistrictId: '9676' },
+  { id: 'gaziantep', name: 'Gaziantep', plate: 27, lat: 37.0662, lng: 37.3833, diyanetCityId: '532', diyanetDistrictId: '9479' },
+  { id: 'sanliurfa', name: 'Şanlıurfa', plate: 63, lat: 37.1674, lng: 38.7955, diyanetCityId: '567', diyanetDistrictId: '9831' },
+  { id: 'kocaeli', name: 'Kocaeli', plate: 41, lat: 40.8533, lng: 29.8815, diyanetCityId: '551', diyanetDistrictId: '9654' },
+  { id: 'mersin', name: 'Mersin', plate: 33, lat: 36.8121, lng: 34.6415, diyanetCityId: '557', diyanetDistrictId: '9737' },
+  { id: 'diyarbakir', name: 'Diyarbakır', plate: 21, lat: 37.9144, lng: 40.2306, diyanetCityId: '525', diyanetDistrictId: '9402' },
+  { id: 'hatay', name: 'Hatay', plate: 31, lat: 36.2023, lng: 36.1613, diyanetCityId: '536', diyanetDistrictId: '20089' },
+  { id: 'manisa', name: 'Manisa', plate: 45, lat: 38.6191, lng: 27.4289, diyanetCityId: '555', diyanetDistrictId: '9716' },
+  { id: 'kayseri', name: 'Kayseri', plate: 38, lat: 38.7312, lng: 35.4787, diyanetCityId: '546', diyanetDistrictId: '9620' },
+  { id: 'samsun', name: 'Samsun', plate: 55, lat: 41.2867, lng: 36.33, diyanetCityId: '566', diyanetDistrictId: '9819' },
+  { id: 'balikesir', name: 'Balıkesir', plate: 10, lat: 39.6484, lng: 27.8826, diyanetCityId: '511', diyanetDistrictId: '9270' },
+  { id: 'kahramanmaras', name: 'Kahramanmaraş', plate: 46, lat: 37.5858, lng: 36.9371, diyanetCityId: '541', diyanetDistrictId: '9577' },
+  { id: 'van', name: 'Van', plate: 65, lat: 38.5012, lng: 43.373, diyanetCityId: '577', diyanetDistrictId: '9930' },
+  { id: 'aydin', name: 'Aydın', plate: 9, lat: 37.856, lng: 27.8416, diyanetCityId: '510', diyanetDistrictId: '9252' },
+  { id: 'denizli', name: 'Denizli', plate: 20, lat: 37.7765, lng: 29.0864, diyanetCityId: '524', diyanetDistrictId: '9392' },
+  { id: 'sakarya', name: 'Sakarya', plate: 54, lat: 40.7569, lng: 30.3781, diyanetCityId: '565', diyanetDistrictId: '9807' },
+  { id: 'tekirdag', name: 'Tekirdağ', plate: 59, lat: 40.9833, lng: 27.5167, diyanetCityId: '572', diyanetDistrictId: '9879' },
+  { id: 'mugla', name: 'Muğla', plate: 48, lat: 37.2153, lng: 28.3636, diyanetCityId: '558', diyanetDistrictId: '9747' },
+  { id: 'eskisehir', name: 'Eskişehir', plate: 26, lat: 39.7767, lng: 30.5206, diyanetCityId: '531', diyanetDistrictId: '9470' },
+  { id: 'mardin', name: 'Mardin', plate: 47, lat: 37.3212, lng: 40.7245, diyanetCityId: '556', diyanetDistrictId: '9726' },
+  { id: 'malatya', name: 'Malatya', plate: 44, lat: 38.3552, lng: 38.3095, diyanetCityId: '554', diyanetDistrictId: '9703' },
+  { id: 'trabzon', name: 'Trabzon', plate: 61, lat: 41.0027, lng: 39.7168, diyanetCityId: '574', diyanetDistrictId: '9905' },
+  { id: 'erzurum', name: 'Erzurum', plate: 25, lat: 39.9055, lng: 41.2658, diyanetCityId: '530', diyanetDistrictId: '9451' },
+  { id: 'ordu', name: 'Ordu', plate: 52, lat: 40.9839, lng: 37.8764, diyanetCityId: '562', diyanetDistrictId: '9782' },
+  { id: 'afyonkarahisar', name: 'Afyonkarahisar', plate: 3, lat: 38.7507, lng: 30.5567, diyanetCityId: '502', diyanetDistrictId: '9167' },
+  { id: 'sivas', name: 'Sivas', plate: 58, lat: 39.7477, lng: 37.0179, diyanetCityId: '571', diyanetDistrictId: '9868' },
+  { id: 'tokat', name: 'Tokat', plate: 60, lat: 40.3167, lng: 36.55, diyanetCityId: '573', diyanetDistrictId: '9887' },
+  { id: 'elazig', name: 'Elazığ', plate: 23, lat: 38.681, lng: 39.2264, diyanetCityId: '528', diyanetDistrictId: '9432' },
+  { id: 'canakkale', name: 'Çanakkale', plate: 17, lat: 40.1553, lng: 26.4142, diyanetCityId: '521', diyanetDistrictId: '9352' },
+  { id: 'edirne', name: 'Edirne', plate: 22, lat: 41.6771, lng: 26.5557, diyanetCityId: '527', diyanetDistrictId: '9419' },
+  { id: 'isparta', name: 'Isparta', plate: 32, lat: 37.7648, lng: 30.5566, diyanetCityId: '538', diyanetDistrictId: '9528' },
+  { id: 'rize', name: 'Rize', plate: 53, lat: 41.0201, lng: 40.5234, diyanetCityId: '564', diyanetDistrictId: '9799' },
+  { id: 'bolu', name: 'Bolu', plate: 14, lat: 40.7392, lng: 31.6089, diyanetCityId: '518', diyanetDistrictId: '9315' },
+  { id: 'nevsehir', name: 'Nevşehir', plate: 50, lat: 38.6244, lng: 34.7239, diyanetCityId: '560', diyanetDistrictId: '9760' },
+  { id: 'kars', name: 'Kars', plate: 36, lat: 40.6013, lng: 43.0975, diyanetCityId: '544', diyanetDistrictId: '9594' },
+  { id: 'sinop', name: 'Sinop', plate: 57, lat: 42.0231, lng: 35.1531, diyanetCityId: '569', diyanetDistrictId: '9847' },
+];
+
+export function getCityById(id: string): CityInfo {
+  const normalized = id.trim().toLowerCase();
+  return TURKISH_CITIES.find((city) => city.id === normalized) ?? TURKISH_CITIES[0];
+}
