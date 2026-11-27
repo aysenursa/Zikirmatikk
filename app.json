@@ -15,6 +15,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.aysenursa.pembezikirmatik",
       "adaptiveIcon": {
         "backgroundColor": "#FFE4EE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -25,6 +26,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d73e0cea-197b-411d-ba71-2b2e845fdc3e"
+      }
+    },
+    "owner": "aysesanur80"
   }
 }
